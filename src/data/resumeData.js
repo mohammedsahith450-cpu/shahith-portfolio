@@ -84,22 +84,7 @@ export const education = [
 // feature lists were taken directly from each project's live demo page.
 // Tech stack chips are included only where the page explicitly states them.
 export const projects = [
-  {
-    id: "predictive-modeling-mla",
-    name: "Predictive Modeling Using Machine Learning",
-    summary:
-      "Interactive predictive modeling simulator comparing Linear Regression, Decision Tree, and Random Forest.",
-    features: [
-      "Model accuracy, confusion matrix, and ROC curve for each algorithm",
-      "Feature importance scoring across models",
-      "Training accuracy over epochs chart",
-      "Model comparison bar chart and classification report",
-      "\"Retrain with new random split\" control for live re-evaluation",
-    ],
-    stack: [], // not explicitly listed on the page — omitted rather than guessed
-    liveUrl: "https://mohammedsahith450-cpu.github.io/predictive-modeling-mla/",
-    githubUrl: null,
-  },
+ 
   {
     id: "sales-analytics-dashboard",
     name: "Sales Analytics Dashboard",
