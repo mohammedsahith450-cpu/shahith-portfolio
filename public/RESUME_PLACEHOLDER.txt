@@ -1,0 +1,5 @@
+Put your actual resume PDF here and rename it to: resume.pdf
+
+The "Download Resume" button in the Hero section links to /resume.pdf,
+which Vite serves directly from this public/ folder. Once you add
+resume.pdf here, you can delete this text file.

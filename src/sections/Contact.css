@@ -1,0 +1,61 @@
+.contact {
+  max-width: 640px;
+}
+
+.contact__text {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-5);
+}
+
+.contact__grid {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-bottom: var(--space-5);
+}
+
+.contact__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-elevated);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.contact__row:last-child {
+  border-bottom: none;
+}
+
+.contact__row:hover,
+.contact__row:focus-visible {
+  background: var(--color-bg-raised);
+  color: var(--color-accent);
+}
+
+.contact__row-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.contact__row-value {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.contact__cta {
+  margin-bottom: var(--space-4);
+}
+
+.contact__location {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-faint);
+}

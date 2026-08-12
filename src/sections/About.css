@@ -1,0 +1,20 @@
+.about {
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.about__text {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+}
+
+.about__direction {
+  font-size: 0.95rem;
+  color: var(--color-text);
+  padding: var(--space-3) var(--space-4);
+  border-left: 2px solid var(--color-accent);
+  background: var(--color-bg-elevated);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
